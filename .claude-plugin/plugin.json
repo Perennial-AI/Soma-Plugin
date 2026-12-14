@@ -1,15 +1,15 @@
 {
   "name": "soma",
-  "displayName": "Soma – The frontier of leadership",
+  "displayName": "Soma - The frontier of leadership",
   "version": "0.3.2",
-  "description": "Soma is the organizational thinking partner from Perennial, purpose-built for the frontier of leadership.",
+  "description": "Run workforce sessions, grow leadership capacity, codify skills and cultural knowledge",
   "author": {
     "name": "Perennial",
-    "url": "https://soma.fyi"
+    "url": "https://soma.fyi/"
   },
   "homepage": "https://soma.fyi",
   "repository": "https://github.com/Perennial-AI/Soma-Plugin",
-  "documentationUrl": "https://soma.fyi/docs/plugins/",
+  "documentationUrl": "https://soma.fyi/docs",
   "supportUrl": "https://soma.fyi/support/",
   "privacyPolicyUrl": "https://soma.fyi/legal/privacy-policy/",
   "termsOfServiceUrl": "https://soma.fyi/legal/terms-of-service/",

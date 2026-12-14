@@ -22,6 +22,10 @@ Connect Soma once from the plugin's Connectors tab, signing in with your Soma ac
 - **Build with Soma** (`deck`, `memo`). Decks, memos and documents for others: Claude writes, Soma supplies what she knows about your organization.
 - **Hand things over** (`import`). Meeting notes, documents and session output go to Soma to keep in your workspace.
 
+## Who writes Soma's answers
+
+Soma's answers are not written by Claude. When you ask, brief or hand something to Soma, Claude sends your request to Soma's service, run by Perennial (soma.fyi). There Soma's own AI agent writes the answer, with your workspace's context, and Claude shows it to you. Soma's agent runs on Anthropic's Claude models through Anthropic's API.
+
 ## Data
 
 Every conversation Claude has with Soma appears in your Soma workspace, streamed live, where you can continue, edit or delete it. Sign in with your existing Soma account and choose the workspace Claude may use. The plugin stores nothing itself.
