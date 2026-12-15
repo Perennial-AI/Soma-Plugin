@@ -1,11 +1,18 @@
 # Changelog
 
+## [0.3.3](https://github.com/Perennial-AI/Soma/compare/soma-plugin-v0.3.2...soma-plugin-v0.3.3) (2026-12-15)
+
+
+### Bug Fixes
+
+* **soma-plugin:** plain listing text for Claude's plugin directory ([df70200](https://github.com/Perennial-AI/Soma/commit/df70200121aef82fcd30ed40f1a585b0da06d956))
+
 ## [0.3.2](https://github.com/Perennial-AI/Soma/compare/soma-plugin-v0.3.1...soma-plugin-v0.3.2) (2026-11-08)
 
 
 ### Bug Fixes
 
-* **soma-plugin:** fixed production URL in .mcp.json ([#313](https://github.com/Perennial-AI/Soma/issues/313)) ([f4bf657](https://github.com/Perennial-AI/Soma/commit/f4bf657b4a0b13c70bebca0d7afdcbbdb1c0a907))
+* **soma-plugin:** the production address of Soma's server ([#313](https://github.com/Perennial-AI/Soma/issues/313)) ([f4bf657](https://github.com/Perennial-AI/Soma/commit/f4bf657b4a0b13c70bebca0d7afdcbbdb1c0a907))
 
 ## [0.3.1](https://github.com/Perennial-AI/Soma/compare/soma-plugin-v0.3.0...soma-plugin-v0.3.1) (2026-10-30)
 
@@ -26,7 +33,7 @@
 
 ### Bug Fixes
 
-* **soma-plugin:** README install steps point at the published marketplace ([#302](https://github.com/Perennial-AI/Soma/issues/302)) ([51677c0](https://github.com/Perennial-AI/Soma/commit/51677c04b241e95dc6007455d63154e9a8a8908c))
+* **soma-plugin:** the README points at the published listing ([#302](https://github.com/Perennial-AI/Soma/issues/302)) ([51677c0](https://github.com/Perennial-AI/Soma/commit/51677c04b241e95dc6007455d63154e9a8a8908c))
 
 ## [0.2.1](https://github.com/Perennial-AI/Soma/compare/soma-plugin-v0.2.0...soma-plugin-v0.2.1) (2026-10-29)
 

@@ -4,14 +4,9 @@ Soma is the organizational thinking partner from Perennial, purpose-built for th
 
 This plugin brings Soma into Claude.
 
-## Install
+## Get Soma
 
-In Claude, add Soma from the plugin directory. In Claude Code:
-
-```
-/plugin marketplace add Perennial-AI/Soma-Plugin
-/plugin install soma@soma-plugin
-```
+Add Soma from Claude's plugin directory.
 
 ## Use it
 
@@ -24,7 +19,7 @@ Connect Soma once from the plugin's Connectors tab, signing in with your Soma ac
 
 ## Who writes Soma's answers
 
-Soma's answers are not written by Claude. When you ask, brief or hand something to Soma, Claude sends your request to Soma's service, run by Perennial (soma.fyi). There Soma's own AI agent writes the answer, with your workspace's context, and Claude shows it to you. Soma's agent runs on Anthropic's Claude models.
+Soma's answers are not written by Claude. When you ask, brief or hand something to Soma, Claude sends your request to Soma's service, run by Perennial (soma.fyi). There Soma writes the answer, with your workspace's context, and Claude shows it to you. Soma runs on Anthropic's Claude models.
 
 ## Data
 

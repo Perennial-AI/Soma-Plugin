@@ -35,7 +35,7 @@ Read files that are not already in context with the environment's file-reading a
 
 ## 3. Screen
 
-Before anything is structured, flag what should not travel into a shared memory by default: named individuals' performance, pay, health or HR matters; customer names; raw interview transcripts; credentials and keys; personal data about third parties. For each, propose remove, generalise, or keep, and let the user decide. Default to removing what the user did not ask to keep.
+Before anything is structured, flag what should not travel into a shared memory by default: named individuals' performance, pay, health or HR matters; customer names; raw interview transcripts; passwords and access keys; personal data about third parties. For each, propose remove, generalise, or keep, and let the user decide. Default to removing what the user did not ask to keep.
 
 ## 4. Structure each document
 
@@ -77,4 +77,4 @@ Tell the user what Soma now has, in her words where she named or placed things, 
 - Never give Soma anything the user has not seen in the manifest.
 - Interview or survey material from outside Soma is summarised and de-identified unless the user explicitly chooses otherwise. Soma's own session interviews are not re-imported; they have their own gate in the app.
 - Do not send names of colleagues or customers unless the user wrote them or chose to keep them in the screen step.
-- If a Soma tool is missing or returns an authentication error, ask the user to connect Soma again (the plugin's Connectors tab in claude.ai, `/mcp` in Claude Code). If it reports no credits, say so and point to Billing in the app. The first call after a quiet period can take up to a minute; do not retry in a loop.
+- If a Soma tool is missing or returns an authentication error, ask the user to connect Soma again (the plugin's Connectors tab in Claude). If it reports no credits, say so and point to Billing in the app. The first call after a quiet period can take up to a minute; do not retry in a loop.
