@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.4](https://github.com/Perennial-AI/Soma/compare/soma-plugin-v0.3.3...soma-plugin-v0.3.4) (2026-12-15)
+
+
+### Bug Fixes
+
+* **soma-plugin:** the licence names Jonathan Fristedt AB ([a9e26dc](https://github.com/Perennial-AI/Soma/commit/a9e26dce49c3369fbdbee7729c6e70f17efdef78))
+
 ## [0.3.3](https://github.com/Perennial-AI/Soma/compare/soma-plugin-v0.3.2...soma-plugin-v0.3.3) (2026-12-15)
 
 
