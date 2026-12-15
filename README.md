@@ -12,10 +12,10 @@ Add Soma from Claude's plugin directory.
 
 Connect Soma once from the plugin's Connectors tab, signing in with your Soma account and choosing the workspace Claude may use. Then:
 
-- **Ask Soma** (`ask`). Claude relays your question and carries the conversation on, with Soma's context and pushback.
-- **Brief Soma** (`brief`). Tell her what you shipped, decided or are struggling with. She remembers it in the app and in Claude.
-- **Build with Soma** (`deck`, `memo`). Decks, memos and documents for others: Claude writes, Soma supplies what she knows about your organization.
-- **Hand things over** (`import`). Meeting notes, documents and session output go to Soma to keep in your workspace.
+- **Ask Soma** (ask). Claude relays your question and carries the conversation on, with Soma's context and pushback.
+- **Brief Soma** (brief). Tell her what you shipped, decided or are struggling with. She remembers it in the app and in Claude.
+- **Build with Soma** (deck, memo). Decks, memos and documents for others: Claude writes, Soma supplies what she knows about your organization.
+- **Hand things over** (import). Meeting notes, documents and session output go to Soma to keep in your workspace.
 
 ## Who writes Soma's answers
 

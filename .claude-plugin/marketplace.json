@@ -2,8 +2,7 @@
   "name": "soma-plugin",
   "description": "Perennial's plugins for Claude: Soma, the organizational thinking partner.",
   "owner": {
-    "name": "Perennial",
-    "url": "https://soma.fyi"
+    "name": "Perennial"
   },
   "plugins": [
     {

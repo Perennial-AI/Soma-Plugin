@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.5](https://github.com/Perennial-AI/Soma/compare/soma-plugin-v0.3.4...soma-plugin-v0.3.5) (2026-12-15)
+
+
+### Bug Fixes
+
+* **soma-plugin:** the icon sits where the directory asks, and the import skill shows its shape in plain words ([bc8c3c1](https://github.com/Perennial-AI/Soma/commit/bc8c3c111461b00e84dbc5aa479e23292c5b9214))
+* **soma-plugin:** the README names the skills as plain words ([3a729d2](https://github.com/Perennial-AI/Soma/commit/3a729d2fb47e7d890b1c8415e68d79ea954a8034))
+
 ## [0.3.4](https://github.com/Perennial-AI/Soma/compare/soma-plugin-v0.3.3...soma-plugin-v0.3.4) (2026-12-15)
 
 

@@ -5,7 +5,7 @@ description: Get material into Soma so she knows and remembers it — meeting no
 
 Soma remembers what she is given, and everything else she does gets better with good context. Importing is how a Claude session leaves something behind. You do the reading, cleaning, analysis and structuring — the work that needs a PDF opened, a spreadsheet analysed or a Notion export tidied — and hand Soma documents that are ready to keep. She files them herself and tells you where they went.
 
-Tools: `whoami` once per session, then `ask_soma` for the hand-over, as one conversation.
+Tools: whoami once per session, then ask_soma for the hand-over, as one conversation.
 
 If you spot the fit yourself — the user has shared or produced something Soma would plainly benefit from and the tools are present — offer it in one line ("Want me to give this to Soma?"). If they say yes, treat everything the conversation already holds as answered.
 
@@ -41,18 +41,13 @@ Before anything is structured, flag what should not travel into a shared memory 
 
 One document per meeting, per report, per topic. A long handbook becomes a handful of documents by chapter; a dozen one-line notes become one document. Aim for documents Soma can read whole and cite, and keep each under about 2,000 words — split a longer one into parts rather than send one long message.
 
-Use this shape, adapted to the material:
+Use this shape, adapted to the material, in this order:
 
-```
-# [Title — what it is, in the organisation's own words]
-[Date] · [Source: file, meeting, tool]
-
-**Summary** — three to six lines.
-
-[Body — the substance: decisions, facts, themes, numbers, kept quotes.]
-
-**Open questions / why this matters** — one to three lines, only if the user said.
-```
+- A title as a heading: what it is, in the organisation's own words.
+- One line with the date and the source (a file, a meeting, a tool).
+- **Summary**, in bold, then three to six lines.
+- The body: the substance, meaning decisions, facts, themes, numbers and kept quotes.
+- Only if the user said: **Open questions / why this matters**, in bold, then one to three lines.
 
 Keep the user's phrasing where it carries meaning. Do not add interpretation the source does not contain; Soma will do her own reading.
 
@@ -60,7 +55,7 @@ Keep the user's phrasing where it carries meaning. Do not add interpretation the
 
 Show a manifest before anything goes to Soma: each document's title, one line on its content, rough size, and what was removed or generalised. Ask "Give these to Soma?" Nothing is sent before a yes.
 
-Then open one `ask_soma` conversation for the import and keep its `conversation_id` throughout.
+Then open one ask_soma conversation for the import and keep its conversation_id throughout.
 
 - **First message**: what this material is, where it comes from, why the user wants her to have it (from the interview), how many documents are coming, and where the user wants them if they said. Ask her to keep each one as a document, as given, and to confirm each — and to say if she merges, renames or changes anything.
 - **Then one document per message.** Wait for her reply before sending the next. Treat it as a conversation, not an upload: if she asks something you can answer from what the user told you (a title, where it belongs), answer on the same conversation; if only the user can answer, come back to them. If she has a better place or name for something, let her.
@@ -70,7 +65,7 @@ Then open one `ask_soma` conversation for the import and keep its `conversation_
 
 ## 6. Report
 
-Tell the user what Soma now has, in her words where she named or placed things, what she changed, and what was skipped and why. Mention the app link only if the user asks where to continue; then give the `app_url` the tool returned.
+Tell the user what Soma now has, in her words where she named or placed things, what she changed, and what was skipped and why. Mention the app link only if the user asks where to continue; then give the app_url the tool returned.
 
 ## Data rules
 

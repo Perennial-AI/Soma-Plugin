@@ -1,7 +1,7 @@
 {
   "name": "soma",
   "displayName": "Soma - The frontier of leadership",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "description": "Run workforce sessions, grow leadership capacity, codify skills and cultural knowledge",
   "author": {
     "name": "Perennial",
@@ -24,5 +24,5 @@
     "thinking partner",
     "workforce sessions"
   ],
-  "icon": "./icon.png"
+  "icon": "./.claude-plugin/icon.png"
 }

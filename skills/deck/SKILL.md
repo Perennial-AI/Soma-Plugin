@@ -23,7 +23,7 @@ If the user has dictated all of this, ask nothing: restate the plan in two lines
 
 ## 2. Gather from Soma in short turns
 
-Call `whoami` once per session if you have not. Then use `ask_soma` as a conversation on one `conversation_id`. Each call is one focused question Soma can answer in a few paragraphs. Do not hand her the whole task in one message: a long prompt is slow and more likely to fail, and you lose the chance to steer on what she actually says.
+Call whoami once per session if you have not. Then use ask_soma as a conversation on one conversation_id. Each call is one focused question Soma can answer in a few paragraphs. Do not hand her the whole task in one message: a long prompt is slow and more likely to fail, and you lose the chance to steer on what she actually says.
 
 A typical sequence:
 
@@ -53,7 +53,7 @@ Review with the user and iterate here. Go back to Soma only for a specific gap.
 
 ## 4. Close the loop
 
-When the user is happy, offer to brief Soma so she remembers what was made and why: what the deck is, for whom, the main claims, what is still open. Follow the `brief` skill — draft, ask, send once. If the deck carries a decision or a framing the organisation should keep, offer to store the outline and notes with the `import` skill.
+When the user is happy, offer to brief Soma so she remembers what was made and why: what the deck is, for whom, the main claims, what is still open. Follow the brief skill — draft, ask, send once. If the deck carries a decision or a framing the organisation should keep, offer to store the outline and notes with the import skill.
 
 ## Data rules
 

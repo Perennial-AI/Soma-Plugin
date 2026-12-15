@@ -23,7 +23,7 @@ If the user has dictated all of this, ask nothing: restate the plan in two lines
 
 ## 2. Gather from Soma in short turns
 
-Call `whoami` once per session if you have not. Then use `ask_soma` as a conversation on one `conversation_id`. Each call is one focused question Soma can answer in a few paragraphs. Do not hand her the whole memo in one message: a long prompt is slow and more likely to fail, and you lose the chance to steer on what she actually says.
+Call whoami once per session if you have not. Then use ask_soma as a conversation on one conversation_id. Each call is one focused question Soma can answer in a few paragraphs. Do not hand her the whole memo in one message: a long prompt is slow and more likely to fail, and you lose the chance to steer on what she actually says.
 
 A typical sequence:
 
@@ -59,7 +59,7 @@ Produce it in whatever document capability the environment offers, in the format
 
 ## 4. Close the loop
 
-When the user is happy, offer to brief Soma so she remembers the position taken and what is still open. Follow the `brief` skill — draft, ask, send once. A memo is usually worth keeping whole: offer to store the finished text with the `import` skill as well.
+When the user is happy, offer to brief Soma so she remembers the position taken and what is still open. Follow the brief skill — draft, ask, send once. A memo is usually worth keeping whole: offer to store the finished text with the import skill as well.
 
 ## Data rules
 
